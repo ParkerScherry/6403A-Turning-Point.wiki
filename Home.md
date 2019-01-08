@@ -1,1 +1,1 @@
-Welcome to the 6403A-Turning-Point wiki!
+Welcome to the 6403A-Turning-Point wiki! I hope to include various resources for future personal use and possible use for others in the future. This wiki should include everything I have learned through out this season such as PID control all the way to how to use GitHub.
